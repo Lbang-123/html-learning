@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width:200px;
+            height:100px;
+            background-color: skyblue;
+            margin :100px auto;
+            text-align: center;
+            line-height: 100px;
+            border :3px solid #000;
+            border-radius: 5px;
+            box-shadow: 2px 2px 2px #ccc;
+        }
+    </style>
+</head>
+<body>
+    <!-- v-show适合频繁切换 v-if适合要么隐藏 要么显示 -->
+    <div id="app">
+        <div v-show ="flag" class="box">我是v-show 控制的盒子</div>
+        <div v-if="flag" class= "box">我是v-if 控制的盒子</div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.14/dist/vue.js"></script>
+    <script>
+
+        const app = new Vue ({
+            el:'#app',
+            data : {
+                flag:true
+            }
+        })
+
+    </script>
+
+
+</body>
+</html>
